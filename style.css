@@ -1,0 +1,374 @@
+/* ==========================================
+   VARIÁVEIS DE CORES (Tema Agro Tecnológico)
+   ========================================== */
+:root {
+    --cor-principal: #1b4d3e;      /* Verde escuro floresta/agro */
+    --cor-secundaria: #00a896;     /* Azul-piscina/Turquesa tecnológico */
+    --cor-fundo: #f4f7f6;          /* Cinza claro levemente esverdeado */
+    --cor-card: #ffffff;           /* Fundo dos cards brancos */
+    --cor-texto: #2c3e50;          /* Texto escuro legível */
+    --cor-botao: #028090;          /* Azul escuro para botões de ação */
+    --cor-botao-hover: #02c39a;    /* Verde claro vibrante para efeitos de hover */
+    --fonte: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==========================================
+   CONFIGURAÇÕES GERAIS E RESETS
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave ao clicar nos links do menu */
+}
+
+body {
+    font-family: var(--fonte);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ==========================================
+   CABECALHO E MENU RESPONSIVO
+   ========================================== */
+.header {
+    background-color: var(--cor-principal);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--cor-secundaria);
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Botão do Menu Hamburguer */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+    transition: 0.4s;
+}
+
+/* ==========================================
+   BANNER PRINCIPAL (HERO)
+   ========================================== */
+.hero {
+    background: linear-gradient(rgba(27, 77, 62, 0.8), rgba(2, 128, 144, 0.7)), 
+                url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-content .highlight {
+    color: var(--cor-secundaria);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+/* Componente de Botão Comum */
+.btn {
+    display: inline-block;
+    background-color: var(--cor-botao);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--cor-botao-hover);
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   SEÇÕES E GRIDS
+   ========================================== */
+.section {
+    padding: 60px 20px;
+    margin: 30px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 2rem;
+    color: var(--cor-principal);
+}
+
+/* Caixas Estilo Bloco Único */
+.card-box {
+    background-color: var(--cor-card);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Sistema de Grid Layout CSS */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 30px;
+}
+
+/* Cards de Funcionalidades */
+.card {
+    background-color: var(--cor-card);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.impact-box {
+    background-color: #eef7f4;
+    padding: 30px;
+    border-left: 5px solid var(--cor-secundaria);
+    border-radius: 0 8px 8px 0;
+}
+
+.impact-box h4 {
+    font-size: 1.2rem;
+    color: var(--cor-principal);
+    margin-bottom: 10px;
+}
+
+/* Citação Motivacional */
+.motivation-quote {
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--cor-botao);
+    margin: 20px 0;
+    padding: 10px;
+}
+
+/* ==========================================
+   COMPONENTE INTERATIVO: ABAS DE TECNOLOGIA
+   ========================================== */
+.tab-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    background-color: #ddd;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.tab-btn.active, .tab-btn:hover {
+    background-color: var(--cor-principal);
+    color: white;
+}
+
+.tab-content-container {
+    background-color: var(--cor-card);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+/* ==========================================
+   COMPONENTE INTERATIVO: QUIZ
+   ========================================== */
+.quiz-item {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.quiz-question {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.quiz-option {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+.quiz-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #e1f5fe;
+    color: #0288d1;
+}
+
+/* ==========================================
+   ANIMAÇÃO E FOOTER
+   ========================================== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+    background-color: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+.footer-content p {
+    margin: 5px 0;
+}
+
+/* ==========================================
+   MEDIA QUERIES (Responsividade Mobile)
+   ========================================== */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: var(--cor-principal);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-menu.active {
+        display: block;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-menu li {
+        padding: 15px 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}

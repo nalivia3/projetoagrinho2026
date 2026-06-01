@@ -1,12 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Conectando Tecnologia e Sustentabilidade</title>
     <link rel="stylesheet" href="style.css">
-    <title>projetoagrinho2026</title>
 </head>
 <body>
-<script src="main.js"></script>    
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Agrinho<span>2026</span></a>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#introducao">Introdução</a></li>
+                    <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+                    <li><a href="#tecnologia">Tecnologia</a></li>
+                    <li><a href="#impactos">Impactos</a></li>
+                    <li><a href="#quiz">Desafio Quiz</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content container">
+            <h1>O Futuro do Campo é <span class="highlight">Sustentável e Tecnológico</span></h1>
+            <p>Descubra como a inovação digital e a preservação ambiental caminham juntas no Agrinho 2026 para alimentar o mundo com consciência.</p>
+            <a href="#introducao" class="btn">Explorar Projeto</a>
+        </div>
+    </section>
+
+    <main class="container">
+        
+        <section id="introducao" class="section card-box animate-section">
+            <h2>Agrinho 2026: Tecnologia, Agricultura e Sustentabilidade</h2>
+            <p>O tema do Agrinho 2026 nos convida a refletir sobre a revolução que está acontecendo nas áreas rurais. Longe de ser apenas o cultivo da terra tradicional, o campo hoje se tornou um hub de inovação. O grande desafio da nossa geração é produzir mais alimentos para uma população em crescimento, utilizando menos recursos naturais e protegendo a biodiversidade do nosso planeta.</p>
+        </section>
+
+        <section id="sustentabilidade" class="section animate-section">
+            <div class="section-title">
+                <h2>Sustentabilidade no Campo</h2>
+                <p>Práticas conscientes que garantem o futuro das próximas gerações.</p>
+            </div>
+            
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon">💧</div>
+                    <h3>Uso Consciente da Água</h3>
+                    <p>Sistemas de irrigação gota a gota controlados por sensores que evitam o desperdício, aplicando a quantidade exata que a planta precisa.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">☀️</div>
+                    <h3>Energia Limpa</h3>
+                    <p>Fazendas movidas a energia solar e biomassa, reduzindo drasticamente a pegada de carbono e tornando a produção autossustentável.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">♻️</div>
+                    <h3>Reciclagem e Solo</h3>
+                    <p>Logística reversa de embalagens e rotação de culturas para manter os nutrientes do solo ricos sem o uso excessivo de químicos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologia" class="section animate-section">
+            <div class="section-title">
+                <h2>Tecnologia de Ponta na Produção</h2>
+                <p>Clique nos botões abaixo para ver os detalhes das inovações agrícolas.</p>
+            </div>
+
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="drones">Drones</button>
+                <button class="tab-btn" data-tab="sensores">Sensores e IoT</button>
+                <button class="tab-btn" data-tab="ia">Inteligência Artificial</button>
+                <button class="tab-btn" data-tab="robotica">Robótica</button>
+            </div>
+
+            <div class="tab-content-container">
+                <div class="tab-pane active" id="drones">
+                    <h3>Drones Agrícolas</h3>
+                    <p>Os drones sobrevoam as plantações mapeando áreas com pragas, falhas de plantio e até aplicando insumos de forma cirúrgica, economizando tempo e insumos agrícolas.</p>
+                </div>
+                <div class="tab-pane" id="sensores">
+                    <h3>Sensores e IoT (Internet das Coisas)</h3>
+                    <p>Dispositivos instalados diretamente no solo medem a umidade, temperatura e nível de nutrientes em tempo real, enviando os dados direto para o celular do produtor.</p>
+                </div>
+                <div class="tab-pane" id="ia">
+                    <h3>Inteligência Artificial (IA)</h3>
+                    <p>Algoritmos analisam dados meteorológicos e históricos de safra para prever o melhor dia para o plantio e para a colheita, minimizando perdas por condições climáticas.</p>
+                </div>
+                <div class="tab-pane" id="robotica">
+                    <h3>Robótica e Automação</h3>
+                    <p>Tratores e colheitadeiras autônomas guiadas por GPS de alta precisão trabalham dia e noite com eficiência milimétrica, evitando a compactação do solo.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="impactos" class="section animate-section">
+            <div class="section-title">
+                <h2>Impactos Positivos</h2>
+                <p>Quem ganha com a união entre tecnologia e ecologia?</p>
+            </div>
+            
+            <div class="grid-2">
+                <div class="impact-box">
+                    <h4>🌱 Para o Produtor e a Economia</h4>
+                    <p>Redução drástica de custos com desperdício, maior produtividade por hectare e valorização dos produtos no mercado internacional pelo selo verde sustentável.</p>
+                </div>
+                <div class="impact-box">
+                    <h4>🏙️ Para as Cidades e Meio Ambiente</h4>
+                    <p>Alimentos mais saudáveis e livres de excesso de defensivos chegando às mesas, rios e lençóis freáticos protegidos contra contaminação e preservação das florestas nativas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="section quiz-section card-box animate-section">
+            <h2>Desafio Agrinho: Teste seus conhecimentos!</h2>
+            <p>Responda às perguntas abaixo e veja se você está pronto para o futuro da agricultura sustentável.</p>
+            
+            <div id="quiz-container">
+                <div class="quiz-item">
+                    <p class="quiz-question">1. Qual tecnologia é usada para mapear falhas e pragas voando sobre a plantação?</p>
+                    <label class="quiz-option"><input type="radio" name="q1" value="0"> Trator manual</label>
+                    <label class="quiz-option"><input type="radio" name="q1" value="1"> Drones inteligentes</label>
+                    <label class="quiz-option"><input type="radio" name="q1" value="0"> Sensores de subsolo</label>
+                </div>
+
+                <div class="quiz-item">
+                    <p class="quiz-question">2. O uso de sensores de umidade no solo ajuda principalmente em qual aspecto?</p>
+                    <label class="quiz-option"><input type="radio" name="q2" value="1"> Economia e uso consciente da água</label>
+                    <label class="quiz-option"><input type="radio" name="q2" value="0"> Acelerar a velocidade do vento</label>
+                    <label class="quiz-option"><input type="radio" name="q2" value="0"> Substituir a luz solar</label>
+                </div>
+
+                <button id="btn-submit-quiz" class="btn">Verificar Resultado</button>
+            </div>
+            
+            <div id="quiz-result" class="quiz-result hidden"></div>
+        </section>
+
+        <section class="section conclusao text-center animate-section">
+            <h2>Construindo o Amanhã Hoje</h2>
+            <blockquote class="motivation-quote">
+                "A tecnologia nos dá as ferramentas; a sustentabilidade nos dá o motivo. Juntos, fazemos da agricultura a maior força de preservação da vida na Terra."
+            </blockquote>
+            <p>O Agrinho 2026 nos mostra que o futuro já começou. Estudantes, produtores e cientistas estão unidos para criar um ecossistema equilibrado, inteligente e próspero.</p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Projeto Agrinho - Criado para Fins Educativos</p>
+            <p>Tecnologia, Agricultura e Sustentabilidade de mãos dadas.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
